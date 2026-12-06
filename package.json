@@ -129,7 +129,7 @@
     "debug": "^4.3.4",
     "dockerode": "^2.5.3",
     "fs-extra": "^8.1.0",
-    "glob": "^7.1.2",
+    "glob": "^14.0.6",
     "jszip": "^3.1.5",
     "lodash": "^4.17.5",
     "nested-error-stacks": "^2.0.0",
